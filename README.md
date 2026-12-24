@@ -1,8 +1,11 @@
-![banner](assets/banner.png)
+# Bounty Agent · When should the agent stop?
 
-# Bounty Agent — Showcase
+**No written policy on AI contributions? Hold the pull request.**
+<img width="960" height="400" alt="walkthrough" src="https://github.com/user-attachments/assets/e757ac2d-9c63-4be4-b3bf-a0353490a752" />
 
-An autonomous agent loop that finds real paid open-source work (bounties, grants, paid evaluations), does it, and submits only where the project allows it in writing. This repository is a **showcase**: design, the submission gate and output formats. The agent source is private.
+[Read the submission rules](docs/GATE.md) · [Inspect the record formats](docs/RECORDS.md)
+
+This case study documents the agent’s submission decisions for open-source work. The implementation is private.
 
 ## The rule that comes first
 
