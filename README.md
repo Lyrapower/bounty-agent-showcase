@@ -1,7 +1,8 @@
 # Bounty Agent · When should the agent stop?
 
 **No written policy on AI contributions? Hold the pull request.**
-<img width="960" height="400" alt="walkthrough" src="https://github.com/user-attachments/assets/e757ac2d-9c63-4be4-b3bf-a0353490a752" />
+
+[![Four cases: a policy that allows AI help, no written policy, a taken issue, and files that differ from the tested ones](docs/walkthrough.gif)](docs/GATE.md)
 
 [Read the submission rules](docs/GATE.md) · [Inspect the record formats](docs/RECORDS.md)
 
